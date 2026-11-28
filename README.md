@@ -220,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2278-percentage-of-letter-in-string](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 | [3174-clear-digits](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3174-clear-digits) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Simulation
 |  |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0137-single-number-ii) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0131-palindrome-partitioning) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Matrix
 |  |
 | ------- |
