@@ -2,10 +2,10 @@ class Solution {
 public:
     int maximumWealth(vector<vector<int>>& acc) {
         int mx=INT_MIN;
-        for(auto i:acc){
+        for(int i=0;i<acc.size();i++){
             int sum=0;
-            for(int j=0;j<i.size();j++){
-                sum+=i[j];
+            for(int j=0;j<acc[i].size();j++){
+                sum+=acc[i][j];
             }
             mx=max(sum,mx);
 
