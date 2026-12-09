@@ -4,13 +4,11 @@ public:
         int n=arr.size();
         int sum=0;
         for(int i=0;i<n;i++){
-            vector<int>ans;
+           int curr=0;
             for(int j=i;j<n;j++){
-                ans.push_back(arr[j]);
-                if(ans.size()%2!=0){
-                    for(int i:ans){
-                        sum+=i;
-                    }
+                curr+=arr[j];
+                if((j-i+1)%2!=0){
+                    sum+=curr;
 
                 }
             }
