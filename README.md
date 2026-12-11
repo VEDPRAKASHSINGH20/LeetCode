@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0682-baseball-game) |
+| [0724-find-pivot-index](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0881-boats-to-save-people) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0724-find-pivot-index) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [4044-count-good-cyclic-rotations](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/4044-count-good-cyclic-rotations) |
 ## String Matching
