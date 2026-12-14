@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0074-search-a-2d-matrix) |
@@ -293,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0090-subsets-ii) |
@@ -400,4 +402,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0796-rotate-string) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
