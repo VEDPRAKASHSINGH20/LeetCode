@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1598-crawler-log-folder) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1844-replace-all-digits-with-characters](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2000-reverse-prefix-of-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0575-distribute-candies) |
 | [1748-sum-of-unique-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Divide and Conquer
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1748-sum-of-unique-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Quickselect
 |  |
