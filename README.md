@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2210-count-hills-and-valleys-in-an-array](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2239-find-closest-number-to-zero](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2239-find-closest-number-to-zero) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2678-number-of-senior-citizens](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2678-number-of-senior-citizens) |
