@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3151-special-array-i](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3151-special-array-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [4044-count-good-cyclic-rotations](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/4044-count-good-cyclic-rotations) |
 ## Greedy
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3842-toggle-light-bulbs](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Hungarian Algorithm
 |  |
 | ------- |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3174-clear-digits](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3174-clear-digits) |
+| [3842-toggle-light-bulbs](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -344,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3842-toggle-light-bulbs](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
