@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2239-find-closest-number-to-zero](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2239-find-closest-number-to-zero) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2574-left-and-right-sum-differences](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2678-number-of-senior-citizens](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2678-number-of-senior-citizens) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0724-find-pivot-index) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2574-left-and-right-sum-differences](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [4044-count-good-cyclic-rotations](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/4044-count-good-cyclic-rotations) |
 ## String Matching
 |  |
