@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0101-symmetric-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0700-search-in-a-binary-search-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0101-symmetric-tree) |
 | [0222-count-complete-tree-nodes](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0222-count-complete-tree-nodes) |
 | [0700-search-in-a-binary-search-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0079-word-search) |
+| [0101-symmetric-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0101-symmetric-tree) |
 ## Trie
 |  |
 | ------- |
@@ -446,4 +449,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0051-n-queens) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/VEDPRAKASHSINGH20/LeetCode/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
